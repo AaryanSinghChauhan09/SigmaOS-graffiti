@@ -1,0 +1,10 @@
+[package]
+name = "SigmaOS-graffiti"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "SigmaOS graffiti component"
+
+[lib]
+name = "graffiti"
+path = "src/lib.rs"

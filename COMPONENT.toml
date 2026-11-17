@@ -3,7 +3,7 @@ name = "SigmaOS-graffiti"
 tier = 2
 stability = "scaffold"
 language = "rust"
-description = "graffiti component"
+description = "graffiti platform GUI toolkit component"
 upstream = []
 
 [contract]

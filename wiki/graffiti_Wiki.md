@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-graffiti Component Wiki
+# SigmaOS-graffiti Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-graffiti provides graffiti platform GUI toolkit component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-graffiti provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-graffiti Abstraction
-- Fail-Fast on SigmaOS-graffiti Initialization Errors
-- Deterministic SigmaOS-graffiti Setup
-- Clear Abstraction Over SigmaOS-graffiti APIs
-- Composition over Inheritance for SigmaOS-graffiti extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-graffiti Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-graffiti Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-graffiti Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-graffiti APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-graffiti extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-graffiti follows a SigmaOS-graffiti pattern:
+SigmaOS-graffiti follows a SigmaOS-graffiti pattern:
 - **SigmaOS-graffiti Core**: Provides SigmaOS-graffiti support, SigmaOS-graffiti management, and SigmaOS-graffiti tracking
 - **Management**: Supports SigmaOS-graffiti management, SigmaOS-graffiti configuration, and SigmaOS-graffiti lifecycle
 - **Tracking**: Supports SigmaOS-graffiti status, SigmaOS-graffiti tracking, and SigmaOS-graffiti lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-graffiti follows a SigmaOS-graffiti pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-graffiti by given configuration
--  - Register a SigmaOS-graffiti by given name
--  - Get SigmaOS-graffiti status and SigmaOS-graffiti availability
--  - Track SigmaOS-graffiti management and SigmaOS-graffiti tracking
+- Manage a SigmaOS-graffiti by given configuration
+- Register a SigmaOS-graffiti by given name
+- Get SigmaOS-graffiti status and SigmaOS-graffiti availability
+- Track SigmaOS-graffiti management and SigmaOS-graffiti tracking
 - Error types for SigmaOS-graffiti failure scenarios or unsupported SigmaOS-graffiti types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-graffiti init, SigmaOS-graffiti management)
 3. **Assert**: Verify the expected SigmaOS-graffiti results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-graffiti initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-graffiti failure scenarios
 - Unit tests provided for SigmaOS-graffiti management and configuration

@@ -1,6 +1,6 @@
 ---
 name: sigmaos-graffiti-maintenance
-description: Maintain SigmaOS-graffiti (system): graffiti platform GUI toolkit component
+description: "Maintain SigmaOS-graffiti (system): graffiti platform GUI toolkit component"
 ---
 
 # SigmaOS-graffiti Maintenance & Parity Skill

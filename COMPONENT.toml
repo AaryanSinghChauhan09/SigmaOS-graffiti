@@ -3,7 +3,7 @@ name = "SigmaOS-graffiti"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "graffiti platform GUI toolkit component"
+description = "graffiti multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]

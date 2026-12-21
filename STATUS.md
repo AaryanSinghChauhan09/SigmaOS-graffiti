@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** graffiti platform GUI toolkit component
+- **Description:** graffiti multicall CLI - backend dispatch over system tools
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-graffiti` · Version `0.1.0` · Kind `gui_toolkit` · Category `Platform`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -4,7 +4,7 @@ graffiti platform GUI toolkit component
 
 ## Overview
 
-`SigmaOS-graffiti` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-graffiti` — graffiti multicall CLI - backend dispatch over system tools. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

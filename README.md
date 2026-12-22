@@ -1,6 +1,6 @@
 # SigmaOS-graffiti
 
-- **Description:** graffiti platform GUI toolkit component
+- **Description:** graffiti multicall CLI - backend dispatch over system tools
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~299 non-empty LOC
 - **Tests:** `tests/` present

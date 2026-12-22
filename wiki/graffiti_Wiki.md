@@ -4,7 +4,7 @@ graffiti platform GUI toolkit component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-graffiti`
 - **Maturity:** Implemented
 - **Language:** rust
 
